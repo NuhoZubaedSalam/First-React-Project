@@ -1,0 +1,15 @@
+.container {
+    background-color: brown;
+    text-align: right;
+    padding: 20px;
+    color: white;
+    margin: 15px;
+}
+
+.container2 {
+    background-color: blueviolet;
+    text-align: center;
+    padding: 20px;
+    color: wheat;
+    margin: 15px;
+}
