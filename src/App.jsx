@@ -5,7 +5,7 @@ function App() {
     const platform = "iOS 26"
     const dummyVar = 102
 
-    const [counter, setCounter] = useState(77)
+    const [counter, setCounter] = useState(0)
 
     function increaseNumber() {
         setCounter(counter+1)
